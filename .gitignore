@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+.vercel/
+.env
+.env.*
+!.env.example
+!frontend/.env.production
+*.local
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.pdf
+*.docx
+*.pptx
+*.bak

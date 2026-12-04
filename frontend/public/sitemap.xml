@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Core pages -->
+  <url><loc>https://unifiedbiconsultancy.com/</loc><priority>1.0</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://unifiedbiconsultancy.com/services</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://unifiedbiconsultancy.com/products</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://unifiedbiconsultancy.com/solutions</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://unifiedbiconsultancy.com/case-studies</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://unifiedbiconsultancy.com/about</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://unifiedbiconsultancy.com/contact</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+
+  <!-- Service detail pages -->
+  <url><loc>https://unifiedbiconsultancy.com/services/ml</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://unifiedbiconsultancy.com/services/transformation</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://unifiedbiconsultancy.com/services/strategy</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://unifiedbiconsultancy.com/services/bi</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://unifiedbiconsultancy.com/services/engineering</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://unifiedbiconsultancy.com/services/governance</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://unifiedbiconsultancy.com/services/ops</loc><priority>0.6</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://unifiedbiconsultancy.com/services/integration</loc><priority>0.6</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://unifiedbiconsultancy.com/services/migration</loc><priority>0.6</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://unifiedbiconsultancy.com/services/training</loc><priority>0.6</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://unifiedbiconsultancy.com/services/performance</loc><priority>0.6</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://unifiedbiconsultancy.com/services/product</loc><priority>0.6</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://unifiedbiconsultancy.com/services/financial</loc><priority>0.6</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://unifiedbiconsultancy.com/services/decision</loc><priority>0.6</priority><changefreq>monthly</changefreq></url>
+
+  <!-- Product detail pages -->
+  <url><loc>https://unifiedbiconsultancy.com/products/audit360</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://unifiedbiconsultancy.com/products/pulse</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://unifiedbiconsultancy.com/products/flow</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://unifiedbiconsultancy.com/products/ready</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+
+  <!-- Case study pages -->
+  <url><loc>https://unifiedbiconsultancy.com/case-studies/credit-risk</loc><priority>0.6</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://unifiedbiconsultancy.com/case-studies/logistics</loc><priority>0.6</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://unifiedbiconsultancy.com/case-studies/ecommerce</loc><priority>0.6</priority><changefreq>monthly</changefreq></url>
+
+  <!-- Legal -->
+  <url><loc>https://unifiedbiconsultancy.com/privacy</loc><priority>0.3</priority><changefreq>yearly</changefreq></url>
+  <url><loc>https://unifiedbiconsultancy.com/terms</loc><priority>0.3</priority><changefreq>yearly</changefreq></url>
+  <url><loc>https://unifiedbiconsultancy.com/security</loc><priority>0.4</priority><changefreq>yearly</changefreq></url>
+
+</urlset>

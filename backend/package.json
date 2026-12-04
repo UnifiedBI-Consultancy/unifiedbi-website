@@ -1,0 +1,29 @@
+{
+  "name": "unifiedbi-consultancy-backend",
+  "version": "1.0.0",
+  "description": "UnifiedBI API server — Express + MongoDB",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "jest --runInBand --forceExit"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@sentry/node": "^8.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-mongo-sanitize": "^2.2.0",
+    "express-rate-limit": "^8.5.1",
+    "helmet": "^8.1.0",
+    "hpp": "^0.2.3",
+    "mongoose": "^9.6.2",
+    "nodemailer": "^8.0.7"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}

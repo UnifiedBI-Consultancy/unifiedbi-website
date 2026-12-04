@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Block internal admin route from indexing
+Disallow: /admin
+
+Sitemap: https://unifiedbiconsultancy.com/sitemap.xml

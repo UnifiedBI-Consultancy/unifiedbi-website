@@ -1,0 +1,173 @@
+@font-face {
+  font-family: 'Outfit';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url('/fonts/outfit-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Outfit';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url('/fonts/outfit-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --canvas: #F5F7FA;
+    --surface: #FFFFFF;
+    --text: #182438;
+    --muted: #526174;
+    --border: #DCE3EA;
+    --control-border: #8291A4;
+    --primary: #22314C;
+    --on-primary: #FFFFFF;
+    --accent: #EE5543;
+    --accent-text: #B7382A;
+    --focus: #2457A6;
+    --selected: #E7EDF6;
+    --primary-dark: var(--primary);
+    --primary-blue: var(--primary);
+    --brand-blue: var(--primary);
+    --accent-red: var(--accent);
+    --container-width: 1760px;
+    --page-gutter: clamp(1rem, 3.5vw, 4rem);
+    font-synthesis: none;
+  }
+
+  body {
+    @apply font-sans bg-white text-brand-charcoal antialiased;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-semibold tracking-tight;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 4px;
+  }
+
+  :target {
+    scroll-margin-top: 100px;
+  }
+
+  button, input, select, textarea {
+    font: inherit;
+  }
+
+  button, a, input, select, textarea {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button, [role="button"] {
+    min-height: 44px;
+  }
+
+  input, select, textarea {
+    border-color: var(--control-border);
+  }
+
+  input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: var(--selected);
+    color: var(--text);
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-brand-blue text-white px-6 py-3 rounded-lg font-medium transition-all hover:bg-brand-charcoal active:scale-95 shadow-sm hover:shadow-md inline-flex items-center justify-center;
+  }
+  
+  .btn-secondary {
+    @apply bg-white text-brand-navy border border-gray-200 px-6 py-3 rounded-lg font-medium transition-all hover:bg-gray-50 active:scale-95 inline-flex items-center justify-center;
+  }
+  
+  .section-container {
+    @apply w-full mx-auto;
+    max-width: var(--container-width);
+    padding-inline: var(--page-gutter);
+  }
+
+  .section-spacing {
+    @apply py-14 sm:py-16 lg:py-20;
+  }
+
+  .page-hero {
+    @apply relative overflow-hidden;
+    padding-block: clamp(3rem, 6vw, 6rem);
+  }
+
+  .section-heading {
+    @apply max-w-2xl mb-8 lg:mb-10;
+  }
+  
+  .card-premium {
+    @apply bg-white border border-gray-100 rounded-xl p-8 shadow-sm transition-all hover:shadow-sm hover:-translate-y-1;
+  }
+
+  .brand-lockup {
+    @apply inline-flex items-center gap-3;
+    min-width: 0;
+  }
+
+  .brand-tagline {
+    font-style: oblique 10deg;
+    font-synthesis: style;
+  }
+
+  .skip-link {
+    @apply fixed left-4 top-4 z-[100] bg-white text-brand-navy px-4 py-3 rounded-lg;
+    transform: translateY(-180%);
+  }
+
+  .skip-link:focus {
+    transform: translateY(0);
+  }
+}
+
+@layer utilities {
+  .bg-brand-navy, .bg-brand-charcoal, .bg-brand-blue {
+    --accent-text: #FF9B8E;
+    --muted: #AAB8CA;
+    --focus: #91B5EF;
+  }
+
+  .bg-white, .bg-brand-light, .bg-brand-canvas, .bg-gray-50 {
+    --accent-text: #B7382A;
+    --muted: #526174;
+    --focus: #2457A6;
+  }
+
+  .text-gray-300, .text-gray-400, .text-gray-500 {
+    color: var(--muted);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
