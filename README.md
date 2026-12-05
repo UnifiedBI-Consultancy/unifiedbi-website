@@ -59,6 +59,7 @@ Set these variables **only in the API project's environment settings**:
 |---|---|
 | `NODE_ENV` | `production` |
 | `MONGODB_URI` | Atlas connection string for a dedicated application database |
+| `MONGODB_DB_NAME` | `unifiedbi_db` (Vercel default); use a separate name for isolated preview data |
 | `ADMIN_KEY` | A fresh cryptographically random secret, not the Docker key |
 | `EMAIL_PROVIDER` | `resend` |
 | `RESEND_API_KEY` | A restricted sending key |
@@ -70,6 +71,8 @@ Leave SMTP credentials unset when using Resend. On Vercel, API requests await
 database readiness and notification completion. A notification failure does
 not discard a saved inquiry; there is no automatic delivery retry queue.
 Rate limits are shared through MongoDB rather than per-function memory.
+On Vercel the database defaults to `unifiedbi_db` even if the driver connection
+string omits its database path; standalone Docker keeps its URI-selected database.
 Use the direct Vercel API endpoint; an additional proxy needs a separate review
 of client-IP forwarding.
 

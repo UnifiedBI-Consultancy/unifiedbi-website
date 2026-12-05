@@ -14,7 +14,10 @@ function connectDB() {
     }
     // Concurrent cold-start requests share one bounded connection attempt.
     if (!connectionPromise) {
+        const databaseName = process.env.MONGODB_DB_NAME?.trim()
+            || (process.env.VERCEL === '1' ? 'unifiedbi_db' : undefined);
         connectionPromise = mongoose.connect(uri.trim(), {
+            ...(databaseName ? { dbName: databaseName } : {}),
             maxPoolSize: 5,
             serverSelectionTimeoutMS: 5000,
             connectTimeoutMS: 5000,

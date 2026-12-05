@@ -10,6 +10,8 @@ const originalEnv = { ...process.env };
 beforeEach(() => {
     jest.resetModules();
     process.env.MONGODB_URI = 'mongodb://localhost/test';
+    delete process.env.VERCEL;
+    delete process.env.MONGODB_DB_NAME;
 });
 
 afterEach(() => {
@@ -52,4 +54,32 @@ test('a disconnected warm instance can reconnect', async () => {
     mongoose.connection.readyState = 0;
     await connectDB();
     expect(mongoose.connect).toHaveBeenCalledTimes(2);
+});
+
+test('Vercel selects the application database when the driver URI omits a database', async () => {
+    process.env.VERCEL = '1';
+    process.env.MONGODB_URI = 'mongodb+srv://example.mongodb.net/';
+    const mongoose = require('mongoose');
+    mongoose.connect.mockResolvedValue(mongoose);
+    const { connectDB } = require('../src/config/db');
+    await connectDB();
+    expect(mongoose.connect.mock.calls[0][1].dbName).toBe('unifiedbi_db');
+});
+
+test('standalone connections preserve the database specified by their URI', async () => {
+    const mongoose = require('mongoose');
+    mongoose.connect.mockResolvedValue(mongoose);
+    const { connectDB } = require('../src/config/db');
+    await connectDB();
+    expect(mongoose.connect.mock.calls[0][1]).not.toHaveProperty('dbName');
+});
+
+test('an explicit database override supports isolated preview data', async () => {
+    process.env.VERCEL = '1';
+    process.env.MONGODB_DB_NAME = 'unifiedbi_preview';
+    const mongoose = require('mongoose');
+    mongoose.connect.mockResolvedValue(mongoose);
+    const { connectDB } = require('../src/config/db');
+    await connectDB();
+    expect(mongoose.connect.mock.calls[0][1].dbName).toBe('unifiedbi_preview');
 });
